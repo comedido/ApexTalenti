@@ -26,4 +26,9 @@ export const config = {
     nocodbBaseUrl: requireEnv("NOCODB_BASE_URL"),
     nocodbToken: requireEnv("NOCODB_TOKEN"),
     nocodbTablePath: requireEnv("NOCODB_TABLE_PATH"),
+    cloudflareAccountId: requireEnv("CLOUDFLARE_ACCOUNT_ID"),
+    cloudflareRegistrarToken: requireEnv("CLOUDFLARE_REGISTRAR_TOKEN"),
+    resendApiKey: requireEnv("RESEND_API_KEY"),
+    emailFrom: requireEnv("EMAIL_FROM"),
+    emailAdminTo: requireEnv("EMAIL_ADMIN_TO"),
 };
